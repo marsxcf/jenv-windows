@@ -41,3 +41,5 @@ TestResults/
 # Inno Setup build output
 packaging/Output/
 *.exe.tmp
+.claude/skills
+.agents/skills
